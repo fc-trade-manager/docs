@@ -1,39 +1,40 @@
 # FC Trade Manager — Documentação
 
-[English](README.md)
+[English](README.md) | **Português (BR)**
 
-Repositório central destinado à documentação técnica, especificações funcionais, arquitetura de sistema e artefatos de Garantia de Qualidade (QA) do projeto **FC Trade Manager**.
+Documentação do projeto **FC Trade Manager**, um app de portfólio que acompanha cartas do EA SPORTS FC Ultimate Team como uma carteira de trades: catálogo de mercado com histórico de preços, watchlist com metas de compra e venda, trades com o lucro calculado após a taxa do mercado, dashboard e alertas de preço.
 
----
-
-## 📋 Visão Geral
-
-O **FC Trade Manager** é uma plataforma orientada a dados voltada para o rastreamento de mercado, análise de negociações e gerenciamento de elenco/ativos no modo Ultimate Team. Este repositório concentra o planejamento e a rastreabilidade do ciclo de vida do desenvolvimento (SDLC).
+> **Projeto de fã, não oficial.** Não tem afiliação, endosso ou ligação com a Electronic Arts. As cartas e todos os preços são dados fictícios de demonstração.
 
 ---
 
-## 📁 Estrutura do Repositório
+## O que há aqui
 
-```text
-├── docs/
-│   ├── requirements/        # Requisitos Funcionais (RF), Não Funcionais (RNF) e Regras de Negócio (RN)
-│   ├── architecture/        # Diagramas de arquitetura, fluxos de dados e modelagem do banco (DER)
-│   ├── api/                 # Contratos de API, payloads e especificações de endpoints
-│   └── qa/                  # Plano de testes, cenários BDD, matriz de rastreabilidade e relatórios
-├── README.md
-└── README.pt-br.md
+| Documento | Conteúdo | Arquivos |
+| --- | --- | --- |
+| Requisitos (v2) | Requisitos funcionais e não funcionais, regras de negócio, histórias de usuário, modelo de dados, stack, endpoints e status do projeto | [PDF](docs/requirements/documentacao-de-requisitos-v2.pdf) · [DOCX](docs/requirements/documentacao-de-requisitos-v2.docx) |
+
+Próximos: o plano de testes e os diagramas de arquitetura.
+
+Os IDs dos requisitos são estáveis, porque código e testes se referem a eles: **RF** (funcional), **RNF** (não funcional), **RN** (regra de negócio) e **HU** (história de usuário).
+
+## Estrutura
+
+```
+docs/
+└── requirements/    Documento de requisitos (.docx e .pdf)
 ```
 
----
+## Repositórios
 
-## 🔗 Repositórios Relacionados
+| Repositório | Descrição |
+| --- | --- |
+| [backend](https://github.com/fc-trade-manager/backend) | API ASP.NET Core com PostgreSQL |
+| [frontend](https://github.com/fc-trade-manager/frontend) | Interface em React |
+| [price-seed-script](https://github.com/fc-trade-manager/price-seed-script) | Gerador de preços simulados (Python) |
 
-* **Backend / API:** 
-* **Frontend:** 
-* **Automação de Testes:** 
+A lista completa está na [página da organização](https://github.com/fc-trade-manager).
 
----
+## Créditos
 
-## 📌 Convenções
-
-* ...
+Autor: [Mysterion147](https://github.com/Mysterion147) · Licença: [MIT](LICENSE)

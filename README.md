@@ -1,41 +1,40 @@
 # FC Trade Manager — Documentation
 
-[Português (BR)](README.pt-BR.md)
+**English** | [Português (BR)](README.pt-BR.md)
 
-Central repository dedicated to technical documentation, functional specifications, system architecture, and Quality Assurance (QA) artifacts for the **FC Trade Manager** project.
+Project documentation for **FC Trade Manager**, a portfolio app that tracks EA SPORTS FC Ultimate Team cards as a trading portfolio: market catalog with price history, watchlist with buy and sell targets, trades with profit calculated after the market fee, dashboard and price alerts.
 
----
-
-## 📋 Overview
-
-**FC Trade Manager** is a data-driven platform designed for Ultimate Team market tracking, trade analytics, and squad/asset management. This repository centralizes project planning and Software Development Life Cycle (SDLC) traceability.
+> **Unofficial fan project.** It is not affiliated with, endorsed by or connected to Electronic Arts. The cards and all prices are fictional demo data.
 
 ---
 
-## 📁 Repository Structure
+## What is here
 
-```text
-├── docs/
-│   ├── requirements/        # Functional (FR), Non-Functional (NFR), and Business Rules (BR)
-│   ├── architecture/        # Architecture diagrams, data flows, and database modeling (ERD)
-│   ├── api/                 # API contracts, payloads, and endpoint specifications
-│   └── qa/                  # Test plans, BDD scenarios, traceability matrix, and reports
-├── README.md
-└── README.pt-br.md
+| Document | Content | Files |
+| --- | --- | --- |
+| Requirements (v2, Portuguese) | Functional and non-functional requirements, business rules, user stories, data model, stack, endpoints and project status | [PDF](docs/requirements/documentacao-de-requisitos-v2.pdf) · [DOCX](docs/requirements/documentacao-de-requisitos-v2.docx) |
+
+Next: the test plan and the architecture diagrams.
+
+Requirement IDs are written in Portuguese and stay stable, because code and tests refer to them: **RF** (functional), **RNF** (non-functional), **RN** (business rule) and **HU** (user story).
+
+## Structure
+
+```
+docs/
+└── requirements/    Requirements document (.docx and .pdf)
 ```
 
----
+## Repositories
 
-## 🔗 Related Repositories
+| Repository | Description |
+| --- | --- |
+| [backend](https://github.com/fc-trade-manager/backend) | ASP.NET Core API with PostgreSQL |
+| [frontend](https://github.com/fc-trade-manager/frontend) | React interface |
+| [price-seed-script](https://github.com/fc-trade-manager/price-seed-script) | Simulated price generator (Python) |
 
-* **Backend / API:** [Repo](https://github.com/fc-trade-manager/backend)
-* **Frontend:** [Repo](https://github.com/fc-trade-manager/frontend)
-* **E2E Testing:** [Repo](link)
-* **API Testing:** [Repo](link)
-* **Performance Testins:** [Repo](link)`
+The full list is on the [organization page](https://github.com/fc-trade-manager).
 
----
+## Credits
 
-## 📌 Conventions
-
-* ...
+Author: [Mysterion147](https://github.com/Mysterion147) · License: [MIT](LICENSE)
